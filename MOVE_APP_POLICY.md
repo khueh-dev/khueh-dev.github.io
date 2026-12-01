@@ -2,7 +2,7 @@
 
 Public file: **https://khueh-dev.github.io/move-app-policy.json**
 
-NINE:theMOVE reads this file when START is pressed on the intro screen (from 1.0.52, versionCode 52). Older versions do
+NINE:theMOVE reads this file when the intro screen opens and checks it when START is pressed (from 1.0.52, versionCode 52). Older versions do
 not read it.
 
 - `configKey` stays `android_version_policy`.
