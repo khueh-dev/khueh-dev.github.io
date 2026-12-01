@@ -32,6 +32,22 @@
       "order": 1,
       "enabled": true,
       "icon": "https://khueh-dev.github.io/family-icons/move-7ef65c4aba11.png"
+    },
+    {
+      "id": "cube",
+      "package": "com.studionine.ninethecube",
+      "name": "NINE:theCUBE",
+      "order": 6,
+      "enabled": true,
+      "icon": "https://khueh-dev.github.io/family-icons/cube-c3e427114a19.png"
+    },
+    {
+      "id": "diceknight",
+      "package": "com.studionine.ninethediceknight",
+      "name": "NINE:theDiceKnight",
+      "order": 5,
+      "enabled": true,
+      "icon": "https://khueh-dev.github.io/family-icons/diceknight-61ab86d5abae.png"
     }
   ]
 }
