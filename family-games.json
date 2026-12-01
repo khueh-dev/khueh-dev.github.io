@@ -6,14 +6,14 @@
       "package": "com.studionine.ninetheblocks",
       "name": "NINE:theBlocks",
       "icon": "https://khueh-dev.github.io/family-icons/blocks-cf40e759720e.png",
-      "order": 4,
+      "order": 1,
       "enabled": true
     },
     {
       "id": "bounce",
       "package": "com.studionine.ninethebounce",
       "name": "NINE:theBounce",
-      "order": 3,
+      "order": 4,
       "enabled": true,
       "icon": "https://khueh-dev.github.io/family-icons/bounce-60deb00db70b.png"
     },
@@ -29,7 +29,7 @@
       "id": "move",
       "package": "com.studionine.ninethemove",
       "name": "NINE:theMOVE",
-      "order": 1,
+      "order": 3,
       "enabled": true,
       "icon": "https://khueh-dev.github.io/family-icons/move-7ef65c4aba11.png"
     },
@@ -37,7 +37,7 @@
       "id": "cube",
       "package": "com.studionine.ninethecube",
       "name": "NINE:theCUBE",
-      "order": 6,
+      "order": 5,
       "enabled": true,
       "icon": "https://khueh-dev.github.io/family-icons/cube-c3e427114a19.png"
     },
@@ -45,7 +45,7 @@
       "id": "diceknight",
       "package": "com.studionine.ninethediceknight",
       "name": "NINE:theDiceKnight",
-      "order": 5,
+      "order": 6,
       "enabled": true,
       "icon": "https://khueh-dev.github.io/family-icons/diceknight-61ab86d5abae.png"
     }
