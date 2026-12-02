@@ -4,7 +4,7 @@ Public file: **https://khueh-dev.github.io/cube-app-policy.json**
 
 NINE:theCUBE 0.6.20 (26) and later read this file once per launch (0.6.19 was never published). Earlier versions do not read it.
 
-Current value (2026-12-02, after 0.6.20 was published): minimum 0, recommended 0.
+Current value (2026-12-02, after 0.6.20 was published): minimum 26, recommended 26 (0.6.20).
 
 - `configKey` stays `android_version_policy`.
 - `androidMinVersionCode`: an installed version code below this shows the update screen and START stays closed. `0` means no minimum.
