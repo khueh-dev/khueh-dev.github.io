@@ -1,0 +1,11 @@
+{
+  "configKey": "android_version_policy",
+  "androidMinVersionCode": 0,
+  "androidRecommendedVersionCode": 0,
+  "androidMinVersionName": "",
+  "androidStoreUrl": "https://play.google.com/store/apps/details?id=com.studionine.ninethelink",
+  "forceUpdateTitleKo": "업데이트가 필요해요",
+  "forceUpdateMessageKo": "새 버전으로 업데이트한 뒤 다시 시작해 주세요.",
+  "forceUpdateTitleEn": "Update required",
+  "forceUpdateMessageEn": "Please update to the latest version and start again."
+}
