@@ -48,6 +48,14 @@
       "order": 6,
       "enabled": true,
       "icon": "https://khueh-dev.github.io/family-icons/diceknight-61ab86d5abae.png"
+    },
+    {
+      "id": "link",
+      "package": "com.studionine.ninethelink",
+      "name": "NINE:theLINK",
+      "order": 7,
+      "enabled": true,
+      "icon": "https://khueh-dev.github.io/family-icons/link-1049d012fbcc.png"
     }
   ]
 }
